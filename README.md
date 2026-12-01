@@ -4,6 +4,8 @@ Xevlo is a pomodoro focus timer with ambient sounds, for working in short focuse
 
 ![Xevlo timer screen](screenshot.png)
 
+GrowthX Off Campus code: WXN55F
+
 ## What it does
 
 - Pomodoro timer on real timestamps: when a session starts, the app stores the exact end time, so the countdown stays correct after the app is closed or the phone sleeps and is reopened.
