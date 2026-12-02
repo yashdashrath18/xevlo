@@ -1,4 +1,6 @@
-# Xevlo: Focus in short bursts, with sound
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Xevlo banner" width="100%">
+</p>
 
 Xevlo is a pomodoro focus timer with ambient sounds, for working in short focused intervals with calming background sound. Pick a task, pick a sound, press start, and stay with one thing until the timer rings. No account, no ads, no internet needed.
 
